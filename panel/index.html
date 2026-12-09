@@ -1,0 +1,9 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Comandas · Hip Luxo</title><link rel="stylesheet" href="../pedido.css"></head><body><header><a href="../index.html"><img src="../assets/logo.svg" alt=""> Hip Luxo</a><span>Ateliê de Taiobeiras</span></header><main><aside><img src="../assets/atelier.jpg" alt="Bancada de joalheria"><p>Produção e entrega</p><h1>Comandas do ateliê.</h1><p>Copie a ficha recebida no WhatsApp e prepare a via que acompanha o par da bancada até o despacho.</p></aside><section><form id="painel"><h2>Preparar comanda</h2><label>Ficha recebida<textarea rows="8" id="entrada" required placeholder="Cole aqui a mensagem do cliente"></textarea></label><label>Etapa<select id="etapa"><option>A confirmar</option><option>Em produção</option><option>Pronto para despacho</option><option>Despachado</option></select></label><label>Observações de produção e garantia<textarea id="notas" placeholder="Registre os detalhes combinados com o cliente"></textarea></label><button>Gerar via para impressão</button><p>Os dados ficam nesta aba até ela ser fechada.</p></form><article hidden id="via"><p>HIP LUXO · TAIOBEIRAS</p><h2>Comanda de produção</h2><pre id="saida"></pre><button onclick="window.print()">Imprimir ou salvar PDF</button></article></section></main><script>
+painel.onsubmit = event => {
+  event.preventDefault();
+  saida.textContent = entrada.value.trim() + '\n\nEtapa: ' + etapa.value + '\nObservações: ' + (notas.value.trim() || '—') + '\n\nConferido por: ____________________';
+  via.hidden = false;
+  via.scrollIntoView();
+};
+painel.oninput = () => { via.hidden = true; };
+</script></body></html>
