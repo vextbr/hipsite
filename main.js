@@ -31,10 +31,10 @@
       const article = document.createElement('article');
       article.className = 'product';
       const link = document.createElement('a');
-      link.href = "pedido.html?modelo=" + encodeURIComponent(piece.name);
+      link.href = "produto.html?modelo=" + encodeURIComponent(piece.name);
       link.target = '_self';
       link.rel = 'noopener noreferrer';
-      link.setAttribute('aria-label', `Preparar ficha para ${piece.name}`);
+      link.setAttribute('aria-label', `Ver detalhes de ${piece.name}`);
       const cover = document.createElement('div');
       cover.className = 'product-photo';
       const image = document.createElement('img');
@@ -62,7 +62,7 @@
       label.textContent = piece.category;
       title.append(heading, label);
       const price = document.createElement('span');
-      price.textContent = 'Preparar ficha';
+      price.textContent = 'Ver detalhes';
       info.append(title, price);
       link.append(cover, info);
       article.append(link);

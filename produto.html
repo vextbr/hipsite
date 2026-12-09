@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Detalhes da joia · Hip Luxo</title>
+  <link rel="stylesheet" href="pedido.css">
+</head>
+<body>
+  <header><a href="index.html"><img src="assets/logo.svg" alt="">Hip Luxo</a><a class="voltar" href="index.html#joias">Voltar à vitrine</a></header>
+  <main class="detalhe">
+    <figure class="galeria">
+      <div class="imagem"><img id="imagem" alt=""></div>
+      <figcaption>
+        <div role="group" aria-label="Visualização da peça">
+          <button type="button" data-zoom="false" aria-pressed="true">Foto</button>
+          <button type="button" data-zoom="true" aria-pressed="false">Detalhe ampliado</button>
+        </div>
+        <span>Fotografia ilustrativa</span>
+      </figcaption>
+    </figure>
+    <section>
+      <p class="etiqueta" id="categoria"></p>
+      <h1 id="produto"></h1>
+      <p class="descricao" id="descricao"></p>
+      <p class="consulta">Valor e disponibilidade sob consulta</p>
+      <form action="pedido.html">
+        <input type="hidden" name="modelo" id="modelo">
+        <div id="opcoes"></div>
+        <label>Quantidade <input type="number" name="quantidade" value="1" min="1" max="20" required></label>
+        <button class="acao principal">Continuar para a encomenda</button>
+      </form>
+      <details><summary>Materiais e acabamento</summary><p>A foto apresenta a proposta visual da peça. Confirme material, acabamento e opções de personalização com a Hip Luxo.</p></details>
+      <details><summary>Prazo, entrega e garantia</summary><p>A loja informa as condições pelo WhatsApp depois de receber a ficha.</p></details>
+    </section>
+  </main>
+  <script src="catalogo.js"></script>
+  <script src="produto.js"></script>
+</body>
+</html>

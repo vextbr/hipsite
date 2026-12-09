@@ -18,3 +18,9 @@
     { name: 'Colar Aurora', category: 'Colares', image: 'assets/photo-1659682695085-6b66aa8bfef2.jpg', alt: 'Colar delicado usado no colo' },
     { name: 'Alianças Laço', category: 'Alianças', image: MEDIA.rings, alt: 'Anéis em fotografia ilustrativa para consulta de alianças', position: '70% center' }
   ];
+const DIMENSIONS = {
+  'Alianças': ['Primeira aliança', 'Segunda aliança'],
+  'Anéis': ['Circunferência do dedo'],
+  'Pulseiras': ['Circunferência do pulso'],
+  'Colares': ['Comprimento desejado']
+};
