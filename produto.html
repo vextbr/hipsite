@@ -4,31 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Detalhes da joia · Hip Luxo</title>
-  <link rel="stylesheet" href="pedido.css">
+  <link rel="stylesheet" href="comercio.css">
 </head>
-<body>
-  <header><a href="index.html"><img src="assets/logo.svg" alt="">Hip Luxo</a><a class="voltar" href="index.html#joias">Voltar à vitrine</a></header>
+<body class="produto-page">
+  <header class="loja-top"><a class="marca" href="index.html"><img src="assets/logo.svg" alt=""><span>Hip Luxo</span></a><a class="voltar" href="index.html#joias">Voltar à vitrine</a></header>
   <main class="detalhe">
     <figure class="galeria">
-      <div class="imagem"><img id="imagem" alt=""></div>
+      <div class="imagem"><img id="imagem" alt=""><span>Imagem ilustrativa</span></div>
       <figcaption>
         <div role="group" aria-label="Visualização da peça">
-          <button type="button" data-zoom="false" aria-pressed="true">Foto</button>
-          <button type="button" data-zoom="true" aria-pressed="false">Detalhe ampliado</button>
+          <button type="button" data-zoom="false" aria-pressed="true"><img alt="">Foto</button>
+          <button type="button" data-zoom="true" aria-pressed="false"><img alt="">Detalhe</button>
         </div>
-        <span>Fotografia ilustrativa</span>
+
       </figcaption>
     </figure>
-    <section>
+    <section class="configuracao">
       <p class="etiqueta" id="categoria"></p>
       <h1 id="produto"></h1>
       <p class="descricao" id="descricao"></p>
-      <p class="consulta">Valor e disponibilidade sob consulta</p>
+      <p class="consulta">Sob consulta</p>
       <form action="pedido.html">
         <input type="hidden" name="modelo" id="modelo">
         <div id="opcoes"></div>
-        <label>Quantidade <input type="number" name="quantidade" value="1" min="1" max="20" required></label>
-        <button class="acao principal">Continuar para a encomenda</button>
+        <label class="quantidade">Quantidade <input type="number" name="quantidade" value="1" min="1" max="20" required></label>
+        <div class="barra-acao"><button class="acao principal">Continuar para a encomenda</button></div>
       </form>
       <details><summary>Materiais e acabamento</summary><p>A foto apresenta a proposta visual da peça. Confirme material, acabamento e opções de personalização com a Hip Luxo.</p></details>
       <details><summary>Prazo, entrega e garantia</summary><p>A loja informa as condições pelo WhatsApp depois de receber a ficha.</p></details>

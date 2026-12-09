@@ -21,6 +21,7 @@ image.src = piece.image;
 image.alt = piece.alt;
 image.style.objectPosition = piece.position || 'center';
 document.querySelectorAll('[data-zoom]').forEach(button => {
+  button.querySelector('img').src = piece.image;
   button.onclick = () => {
     image.classList.toggle('ampliada', button.dataset.zoom === 'true');
     document.querySelectorAll('[data-zoom]').forEach(option => option.setAttribute('aria-pressed', String(option === button)));
